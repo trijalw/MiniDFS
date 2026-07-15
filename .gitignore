@@ -1,0 +1,29 @@
+# MiniDFS Git Ignore
+
+# Object Files
+*.o
+common/*.o
+metadata_server/*.o
+storage_node/*.o
+client/*.o
+
+# Executables
+mdfs_server
+mdfs_node
+mdfs_client
+test_mds
+*.exe
+
+# Databases & Runtime State
+metadata.db
+logs/
+storage/
+
+# Temporary files
+test_file.txt
+downloaded_file.txt
+downloaded_file_replicated.txt
+*.log
+.vs/
+.idea/
+.vscode/
